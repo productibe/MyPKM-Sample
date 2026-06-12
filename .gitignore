@@ -1,0 +1,6 @@
+.DS_Store
+.env
+*.log
+*.tmp
+.obsidian/workspace.json
+*sync-conflict*
