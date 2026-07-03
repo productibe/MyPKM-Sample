@@ -4,3 +4,4 @@
 *.tmp
 .obsidian/workspace.json
 *sync-conflict*
+.claude/
