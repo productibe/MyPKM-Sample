@@ -2,7 +2,7 @@
 type: permanent
 date: 2026-05-19
 number: 2B1
-tags: AI, 연결
+tags: [AI, 연결]
 source: 9.Daily_Notes/2026-05-18
 ---
 

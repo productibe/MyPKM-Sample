@@ -2,7 +2,7 @@
 type: permanent
 date: 2026-05-20
 number: 2B2
-tags: AI, 판단기준
+tags: [AI, 판단기준]
 source: 9.Daily_Notes/2026-05-18
 ---
 
