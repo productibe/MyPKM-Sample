@@ -1,7 +1,9 @@
 .DS_Store
 .env
 *.log
-*.tmp
+node_modules/
+.venv/
 .obsidian/workspace.json
-*sync-conflict*
+.obsidian/graph.json
+.obsidian/snippets/book-print.css
 .claude/
